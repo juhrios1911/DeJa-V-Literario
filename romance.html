@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categorias | Déjà Vu Literário</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="romance.css">
+    <script src="index.js"></script>
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">DEJÁ VU LITERÁRIO</div>
+    <ul class="nav-links">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="categoria.html" class="ativo">Categorias</a></li>
+        <li><a href="perfil.html">Meu perfil</a></li>
+        <li><a href="quemsomos.html">Quem somos</a></li>
+    </ul>
+    <a href="categoria.html" class="nav-btn">Sair</a>
+</nav>
+
+<main class="categoria-main">
+
+    <!-- ================== FILTROS ================== -->
+    <div class="filtros">
+        <a href="romance.html" class="filtro">Romance</a>
+        <a href="ficçao.html" class="filtro">Ficção</a>
+        <a href="suspense.html" class="filtro">Suspense</a>
+        <a href="aventura.html" class="filtro">Aventura</a>
+        
+    </div>
+
+    <!-- ================== ROMANCE ================== -->
+    <section id="romance">
+        <h2>Romance</h2>
+        <div class="grid-series">
+            <!-- 10 livros simulados -->
+            <div class="card-serie"> <!--LIVRO 1-->
+                <img src="https://canalbooks.com.br/wp-content/uploads/2024/02/Imagens-Canal-Books-2-1-e1708047206305.png" alt="É assim que acaba">
+                <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'É assim que acaba',
+                    '57,00',
+                    'https://canalbooks.com.br/wp-content/uploads/2024/02/Imagens-Canal-Books-2-1-e1708047206305.png',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'É assim que acaba',
+                    '57,00',
+                    'https://canalbooks.com.br/wp-content/uploads/2024/02/Imagens-Canal-Books-2-1-e1708047206305.png',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                <h3>É assim que acaba</h3>
+                <span class="genero">Romance</span>
+                <p class="descricao">Lily Bloom vive um romance conturbado com o cirurgião Ryle Kincaid, o relacionamento torna-se abusivo, espelhando o trauma doméstico de sua infância, o reencontro com seu primeiro amor, Atlas, a obriga a decidir como quebrar esse ciclo. </p>
+            </div>
+
+            <div class="card-serie"> <!--LIVRO 2-->
+                <img src="https://canalbooks.com.br/wp-content/uploads/2024/02/Imagens-Canal-Books-23.png" alt="É assim que começa">
+                <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'É assim que começa',
+                    '65,00',
+                    'https://canalbooks.com.br/wp-content/uploads/2024/02/Imagens-Canal-Books-23.png',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'É assim que começa',
+                    '65,00',
+                    'https://canalbooks.com.br/wp-content/uploads/2024/02/Imagens-Canal-Books-23.png',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+            
+                <h3>É assim que começa</h3>
+                <span class="genero">Romance</span>
+                <p class="descricao">Lily tenta recomeçar sua vida amorosa com Atlas após se divorciar de Ryle, ela precisa lidar com a guarda compartilhada da filha e o ciúme do ex-marido, a trama foca na superação e no desafio de manter um novo amor sob a sombra do passado.</p>
+            </div>
+
+            <div class="card-serie"> <!--LIVRO 3-->
+                <img src="https://i.pinimg.com/736x/a9/56/1f/a9561f0b463b64b9fdd2348134487199.jpg" alt="Mil beijos de garoro">
+               <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'Mil beijos de garoto',
+                    '85,00',
+                    'https://i.pinimg.com/736x/a9/56/1f/a9561f0b463b64b9fdd2348134487199.jpg',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'Mil beijos de garoto',
+                    '85,00',
+                    'https://i.pinimg.com/736x/a9/56/1f/a9561f0b463b64b9fdd2348134487199.jpg',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                <h3>Mil beijos de garoto</h3>
+                <span class="genero">Romance</span>
+                <p class="descricao">Poppy e Rune são amigos de infância que vivem um amor eterno interrompido por uma separação, após anos de silêncio, Rune descobre que o afastamento foi causado por uma doença devastadora, a trama acompanha a luta do casal para valorizar cada segundo antes do impacto final.</p>
+            </div>
+
+            <div class="card-serie"><!--LIVRO 4-->
+                <img src="https://i.pinimg.com/736x/c9/58/0d/c9580def5ef0ae6ff6e39d468fe420bd.jpg" alt="Até o verão terminar">
+                 <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'Até o verão terminar',
+                    '52,00',
+                    'https://i.pinimg.com/736x/c9/58/0d/c9580def5ef0ae6ff6e39d468fe420bd.jpg',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'Até o verão terminar',
+                    '52,00',
+                    'https://i.pinimg.com/736x/c9/58/0d/c9580def5ef0ae6ff6e39d468fe420bd.jpg',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                <h3>Até o verão terminar</h3>
+                <span class="genero">Romance e Suspense</span>
+                <p class="descricao">Beyah precisa passar o verão com o pai que mal conhece após uma tragédia, ela se envolve com o misterioso Samson, criando uma conexão intensa e imediata, juntos, eles lidam com traumas e a certeza de que o romance tem data para acabar.</p>
+            </div>
+
+            <div class="card-serie"><!--LIVRO 5-->
+                <img src="https://i.pinimg.com/originals/61/89/b0/6189b07d4f5e6ee37980d9a9b89cf9e9.jpg" alt="Por lugares incriveis">
+                 <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'Por lugares incriveis',
+                    '52,00',
+                    'https://i.pinimg.com/736x/c9/58/0d/c9580def5ef0ae6ff6e39d468fe420bd.jpg',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'Por lugares incriveis',
+                    '52,00',
+                    'https://i.pinimg.com/736x/c9/58/0d/c9580def5ef0ae6ff6e39d468fe420bd.jpg',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                <h3>Por lugares incriveis</h3>
+                <span class="genero">Romance</span>
+                <p class="descricao">Violet e Finch se unem em um projeto escolar enquanto lutam contra traumas e depressão, viajando por lugares marcantes, eles encontram cura e um amor profundo um no outro, a história explora a saúde mental e a busca por beleza em meio a dores intensas.</p>
+            </div>
+
+            <div class="card-serie"> <!--LIVRO 6-->
+                <img src="https://down-br.img.susercontent.com/file/9f54c906633c95fd39996e0f7c72501c" alt="Os Setes Maridos de Evelyn Hugo">
+                 <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'Os Setes Maridos de Evelyn Hugo',
+                    '45,00',
+                    'https://down-br.img.susercontent.com/file/9f54c906633c95fd39996e0f7c72501c',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'Os Setes Maridos de Evelyn Hugo',
+                    '45,00',
+                    'https://down-br.img.susercontent.com/file/9f54c906633c95fd39996e0f7c72501c',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                <h3>Os Setes Maridos de Evelyn Hugo</h3>
+                <span class="genero">Romance</span>
+                <p class="descricao">Evelyn Hugo narra sua ascensão em Hollywood e seus sete casamentos para uma jornalista, ela revela sua verdadeira sexualidade e o amor secreto que escondeu por décadas, a entrevista expõe uma conexão trágica e inesperada entre a estrela e a repórter.</p>
+            </div>
+
+            <div class="card-serie"> <!--LIVRO 7-->
+                <img src="https://i.pinimg.com/736x/ee/3a/e7/ee3ae70aa910cfcec5a8cfe49346864a.jpg" alt="Todas as suas imperfeições">
+                <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'Todas as suas imperfeições',
+                    '39,90',
+                    'https://i.pinimg.com/736x/ee/3a/e7/ee3ae70aa910cfcec5a8cfe49346864a.jpg',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'Todas as suas imperfeições',
+                    '39,90',
+                    'https://i.pinimg.com/736x/ee/3a/e7/ee3ae70aa910cfcec5a8cfe49346864a.jpg',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                <h3>Todas as suas imperfeições</h3>
+                <span class="genero">Romance</span>
+                <p class="descricao">Quinn e Graham se apaixonam após descobrirem as traições de seus antigos parceiros, anos depois, a luta contra a infertilidade desgasta o casamento com silêncios e mágoas, a trama alterna entre o início perfeito e a crise atual para mostrar se o amor resistirá.</p>
+            </div>
+
+            <div class="card-serie"> <!--LIVRO 8-->
+                <img src="https://assets.melhorescola.com.br/20241022193741454.jpg" alt="A culpa é das estrelas">
+                <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'A culpa é das estrelas',
+                    '79,90',
+                    'https://assets.melhorescola.com.br/20241022193741454.jpg',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'A culpa é das estrelas',
+                    '79,90',
+                    'https://assets.melhorescola.com.br/20241022193741454.jpg',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                <h3>A culpa é das estrelas</h3>
+                <span class="genero">Romance</span>
+                <p class="descricao">Hazel e Augustus se conhecem e se apaixonam em um grupo de apoio para jovens com câncer, superando o medo da entrega, eles vivem um romance intenso marcado pelas limitações da doença, os dois viajam para Amsterdã em uma jornada marcante que transforma suas visões sobre a vida.</p>
+            </div>
+
+            <div class="card-serie"> <!-- LIVRO 9-->
+                <img src="https://tse3.mm.bing.net/th/id/OIP.b0JOc4oKeIMIfIBqf3JdOQHaFj?cb=defcache2defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Todo esse tempo">
+                <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'Todo esse tempo',
+                    '39,90',
+                    'https://tse3.mm.bing.net/th/id/OIP.b0JOc4oKeIMIfIBqf3JdOQHaFj?cb=defcache2defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'Todo esse tempo',
+                    '39,90',
+                    'https://tse3.mm.bing.net/th/id/OIP.b0JOc4oKeIMIfIBqf3JdOQHaFj?cb=defcache2defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                <h3>Todo esse tempo</h3>
+                <span class="genero">Romance</span>
+                <p class="descricao">Kyle sofre um acidente trágico após o término com Kimberly e acorda em luto profundo, ele conhece Marley, uma jovem marcada por perdas, e os dois buscam cura juntos, o romance é abalado por uma reviravolta que questiona o que é real e o que é ilusão.</p>
+            </div>
+
+            <div class="card-serie"><!--LIVRO 10-->
+                <img src="https://3.bp.blogspot.com/-TkplOP5mSHY/WoBRNbONCnI/AAAAAAAAFoI/EHyCBV9en4wrg9UkfIDCE8YB70Il3EaegCLcBGAs/w640-h426/ojogodoamorodio%2B%25282%2529.jpg" alt="O jogo do amor/ódio">
+               <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'O jogo do amor/ódio',
+                    '49,90',
+                    'https://3.bp.blogspot.com/-TkplOP5mSHY/WoBRNbONCnI/AAAAAAAAFoI/EHyCBV9en4wrg9UkfIDCE8YB70Il3EaegCLcBGAs/w640-h426/ojogodoamorodio%2B%25282%2529.jpg',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'O jogo do amor/ódio',
+                    '49,90',
+                    'https://3.bp.blogspot.com/-TkplOP5mSHY/WoBRNbONCnI/AAAAAAAAFoI/EHyCBV9en4wrg9UkfIDCE8YB70Il3EaegCLcBGAs/w640-h426/ojogodoamorodio%2B%25282%2529.jpg',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                <h3>O jogo do amor/ódio</h3>
+                <span class="genero">Romance</span>
+                <p class="descricao">Rivais no trabalho, Lucy e Joshua vivem em uma guerra constante de provocações, a disputa por uma promoção acirra a rivalidade e desperta uma tensão sexual incontrolável, eles descobrem que a linha entre o ódio e o amor é mais tênue do que imaginavam.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================== OUTRAS CATEGORIAS ================== -->
+    <!-- Você pode copiar o bloco acima e mudar o ID e livros para cada categoria: Ficção Científica, Terror, etc. -->
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Déjà Vu Literário. Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>

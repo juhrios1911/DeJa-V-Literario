@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categorias | Déjà Vu Literário</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="romance.css">
+    <script src="index.js"></script>
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">DEJÁ VU LITERÁRIO</div>
+    <ul class="nav-links">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="categoria.html" class="ativo">Categorias</a></li>
+        <li><a href="perfil.html">Meu perfil</a></li>
+        <li><a href="quemsomos.html">Quem somos</a></li>
+    </ul>
+    <a href="categoria.html" class="nav-btn">Sair</a>
+</nav>
+
+<main class="categoria-main">
+
+    <!-- ================== FILTROS ================== -->
+    <div class="filtros">
+        <a href="romance.html" class="filtro">Romance</a>
+        <a href="ficçao.html" class="filtro">Ficção</a>
+        <a href="suspense.html" class="filtro">Suspense</a>
+        <a href="aventura.html" class="filtro">Aventura</a>
+    </div>
+
+    <!-- ================== SUSPENSE ================== -->
+    <section id="Aventura">
+        <h2>Aventura</h2>
+        <div class="grid-series">
+            <!-- 10 livros simulados -->
+            <div class="card-serie"> <!--LIVRO 1-->
+                <img src="https://http2.mlstatic.com/D_NQ_NP_909603-MLB31623511190_072019-O.jpg" alt="O Hobbit">
+                 <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'O Hobbit',
+                    '49,90',
+                    'https://http2.mlstatic.com/D_NQ_NP_909603-MLB31623511190_072019-O.jpg',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'O Hobbit',
+                    '49,90',
+                    'https://http2.mlstatic.com/D_NQ_NP_909603-MLB31623511190_072019-O.jpg',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                <h3>O Hobbit</h3>
+                <span class="genero">Aventura</span>
+                <p class="descricao">Bilbo Bolseiro deixa sua vida pacata para se juntar a Gandalf e treze anões, o grupo enfrenta perigos e criaturas para retomar um tesouro do dragão Smaug, no caminho, Bilbo encontra Gollum e o misterioso anel que mudará seu destino.</p>
+            </div>
+
+            <div class="card-serie"><!--LIVRO 2-->
+                <img src="https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1661032875i/11127.jpg" alt="As Crônicas de Nárnia">
+               <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'As Crônicas de Nárnia',
+                    '97,00',
+                    'https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1661032875i/11127.jpg',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'As Crônicas de Nárnia',
+                    '97,00',
+                    'https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1661032875i/11127.jpg',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                <h3>As Crônicas de Nárnia</h3>
+                <span class="genero">Aventura</span>
+                <p class="descricao">Crianças descobrem o reino mágico de Nárnia através de um guarda-roupa, com a ajuda do leão Aslan, elas lutam para derrotar a Feiticeira Branca, a jornada foca em coragem e sacrifício para libertar o reino do mal.</p>
+            </div>
+
+            <div class="card-serie"><!--LIVRO 3-->
+                <img src="https://tse1.mm.bing.net/th/id/OIP.sQfMjHeSHbTQjyiSqE7SzAHaE8?cb=defcache2defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Na Natureza Selvagem">
+                <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'Na Natureza Selvagem',
+                    '59,90',
+                    'https://tse1.mm.bing.net/th/id/OIP.sQfMjHeSHbTQjyiSqE7SzAHaE8?cb=defcache2defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'Na Natureza Selvagem',
+                    '59,90',
+                    'https://tse1.mm.bing.net/th/id/OIP.sQfMjHeSHbTQjyiSqE7SzAHaE8?cb=defcache2defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                <h3>Na Natureza Selvagem</h3>
+                <span class="genero">Aventura</span>
+                <p class="descricao">Christopher McCandless abandona sua vida privilegiada em busca de liberdade total, sob o nome Alexander Supertramp, ele viaja pelos EUA até o isolamento no Alasca, sua jornada termina em tragédia, gerando reflexões sobre sociedade e sobrevivência.</p>
+            </div>
+
+            <div class="card-serie"><!--LIVRO 4-->
+                <img src="https://images.tcdn.com.br/img/img_prod/1170935/percy_jackson_amp_os_olimpianos_livro_1_o_ladrao_de_raios_edicao_2023_113553_1_c91f2a67797c6a76a89c150d4a401cdc.jpg" alt="Percy Jackson e os Olimpianos">
+                <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'Percy Jackson e os Olimpianos',
+                    '49,90',
+                    'https://images.tcdn.com.br/img/img_prod/1170935/percy_jackson_amp_os_olimpianos_livro_1_o_ladrao_de_raios_edicao_2023_113553_1_c91f2a67797c6a76a89c150d4a401cdc.jpg',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'Percy Jackson e os Olimpianos',
+                    '49,90',
+                    'https://images.tcdn.com.br/img/img_prod/1170935/percy_jackson_amp_os_olimpianos_livro_1_o_ladrao_de_raios_edicao_2023_113553_1_c91f2a67797c6a76a89c150d4a401cdc.jpg',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                <h3>Percy Jackson e os Olimpianos</h3>
+                <span class="genero">Aventura</span>
+                <p class="descricao">O adolescente Percy Jackson descobre ser um semideus filho de Poseidon, acusado de roubar o raio de Zeus, ele parte em missão para evitar uma guerra, entre monstros e deuses, ele luta para provar sua inocência e salvar sua mãe.</p>
+            </div>
+
+            <div class="card-serie"><!--LIVRO 5-->
+                <img src="https://www.lpm.com.br/livros/imagens/viagem_ao_centro_da_terra_classicos_hq_brochura_9788525432292_hd.jpg" alt="Viagem ao Centro da Terra">
+                 <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'Viagem ao Centro da Terra',
+                    '27,00',
+                    'https://www.lpm.com.br/livros/imagens/viagem_ao_centro_da_terra_classicos_hq_brochura_9788525432292_hd.jpg',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'Viagem ao Centro da Terra',
+                    '27,00',
+                    'https://www.lpm.com.br/livros/imagens/viagem_ao_centro_da_terra_classicos_hq_brochura_9788525432292_hd.jpg',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                <h3>Viagem ao Centro da Terra</h3>
+                <span class="genero">Aventura</span>
+                <p class="descricao">O Professor Lidenbrock e seu sobrinho viajam à Islândia para entrar no centro da Terra, eles descobrem um mundo subterrâneo repleto de criaturas pré-históricas e mares, o grupo sobrevive a perigos geológicos antes de ser expelido por um vulcão.</p>
+            </div>
+
+            <div class="card-serie"><!--LIVRO 6-->
+                <img src="https://static.fnac-static.com/multimedia/Images/PT/MC/c6/55/93/9655750/1540-1/tsp20161227143214/A-Invencao-de-Hugo-Cabret.jpg#7c57ba35-5137-4f18-9c53-1a3361834640" alt="A Invenção de Hugo Cabret">
+                <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'A Invenção de Hugo Cabret',
+                    '75,00',
+                    'https://static.fnac-static.com/multimedia/Images/PT/MC/c6/55/93/9655750/1540-1/tsp20161227143214/A-Invencao-de-Hugo-Cabret.jpg#7c57ba35-5137-4f18-9c53-1a3361834640',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'A Invenção de Hugo Cabret',
+                    '75,00',
+                    'https://static.fnac-static.com/multimedia/Images/PT/MC/c6/55/93/9655750/1540-1/tsp20161227143214/A-Invencao-de-Hugo-Cabret.jpg#7c57ba35-5137-4f18-9c53-1a3361834640',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                <h3>A Invenção de Hugo Cabret</h3>
+                <span class="genero">Aventura</span>
+                <p class="descricao">Hugo vive em uma estação de Paris cuidando de relógios após a morte do pai, ele tenta consertar um misterioso androide, a última lembrança que lhe restou, com uma nova amiga, ele encontra a chave que inicia uma aventura surpreendente.</p>
+            </div>
+
+            <div class="card-serie"><!--LIVRO 7-->
+                <img src="https://cdl-static.s3-sa-east-1.amazonaws.com/covers/gg/9788535926163/os-homens-que-nao-amavam-as-mulheres.jpg" alt="Os Homens Que Não Amavam As Mulheres">
+                 <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'Os Homens Que Não Amavam As Mulheres',
+                    '55,00',
+                    'https://cdl-static.s3-sa-east-1.amazonaws.com/covers/gg/9788535926163/os-homens-que-nao-amavam-as-mulheres.jpg',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'Os Homens Que Não Amavam As Mulheres',
+                    '55,00',
+                    'https://cdl-static.s3-sa-east-1.amazonaws.com/covers/gg/9788535926163/os-homens-que-nao-amavam-as-mulheres.jpg',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                <h3>Os Homens Que Não Amavam As Mulheres</h3>
+                <span class="genero">Aventura</span>
+                <p class="descricao">O jornalista Mikael Blomkvist investiga o sumiço de uma jovem ocorrido há 40 anos, ele recebe a ajuda da hacker Lisbeth Salander para desvendar segredos de uma família rica, juntos, eles descobrem crimes ocultos e perversidades da elite sueca.</p>
+            </div>
+
+            <div class="card-serie"><!--LIVRO 8-->
+                <img src="https://2.bp.blogspot.com/-a_6BL56jIH8/VOYROIW27YI/AAAAAAAAFrc/icvtFhkEzPo/s1600/Os%2BGoonies.jpg" alt="Os Goonies">
+                <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'Os Goonies',
+                    '47,00',
+                    'https://2.bp.blogspot.com/-a_6BL56jIH8/VOYROIW27YI/AAAAAAAAFrc/icvtFhkEzPo/s1600/Os%2BGoonies.jpg',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'Os Goonies',
+                    '47,00',
+                    'https://2.bp.blogspot.com/-a_6BL56jIH8/VOYROIW27YI/AAAAAAAAFrc/icvtFhkEzPo/s1600/Os%2BGoonies.jpg',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                <h3>Os Goonies</h3>
+                <span class="genero">Aventura</span>
+                <p class="descricao">Amigos tentam salvar suas casas buscando o tesouro perdido do pirata Willy Caolho, o grupo enfrenta armadilhas mortais e foge de bandidos perigosos, os Fratelli, na jornada, eles fazem amizade com o gigante Sloth e descobrem o valor da união.</p>
+            </div>
+
+            <div class="card-serie"><!--LIVRO 9-->
+                <img src="https://th.bing.com/th/id/R.37089f2e7c11638be511db46c430641c?rik=0vssidO3IliW%2bw&riu=http%3a%2f%2f4.bp.blogspot.com%2f_lDhja-24Evw%2fTUxncDv-CyI%2fAAAAAAAAAgM%2fdqXyuniqvcA%2fs1600%2fO%2benigma%2bdo%2boito.jpg&ehk=g89itFowu3FmLMZVJ%2fpbPTjxoClXOgsHx%2f7CCy%2f20i4%3d&risl=&pid=ImgRaw&r=0" alt="O Enigma do Oito">
+                <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'O Enigma do Oito',
+                    '55,00',
+                    'https://th.bing.com/th/id/R.37089f2e7c11638be511db46c430641c?rik=0vssidO3IliW%2bw&riu=http%3a%2f%2f4.bp.blogspot.com%2f_lDhja-24Evw%2fTUxncDv-CyI%2fAAAAAAAAAgM%2fdqXyuniqvcA%2fs1600%2fO%2benigma%2bdo%2boito.jpg&ehk=g89itFowu3FmLMZVJ%2fpbPTjxoClXOgsHx%2f7CCy%2f20i4%3d&risl=&pid=ImgRaw&r=0',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'O Enigma do Oito',
+                    '55,00',
+                    'https://th.bing.com/th/id/R.37089f2e7c11638be511db46c430641c?rik=0vssidO3IliW%2bw&riu=http%3a%2f%2f4.bp.blogspot.com%2f_lDhja-24Evw%2fTUxncDv-CyI%2fAAAAAAAAAgM%2fdqXyuniqvcA%2fs1600%2fO%2benigma%2bdo%2boito.jpg&ehk=g89itFowu3FmLMZVJ%2fpbPTjxoClXOgsHx%2f7CCy%2f20i4%3d&risl=&pid=ImgRaw&r=0',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                <h3>O Enigma do Oito</h3>
+                <span class="genero">Aventura</span>
+                <p class="descricao">Em 1790, freiras escondem peças de um xadrez lendário com segredos alquímicos, séculos depois, Catherine Velis inicia uma busca global para reencontrar os itens, a disputa milenar revela um jogo de poder onde pessoas são movidas como peças.</p>
+            </div>
+
+            <div class="card-serie"><!--LIVRO 10-->
+                <img src="https://cdn.record.com.br/wp-content/uploads/2020/09/25151355/20156.jpeg" alt="Enola Holmes: O caso do marquês desaparecido">
+                <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'Enola Holmes: O caso do marquês desaparecido',
+                    '54,00',
+                    'https://cdn.record.com.br/wp-content/uploads/2020/09/25151355/20156.jpeg',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'Enola Holmes: O caso do marquês desaparecido',
+                    '54,00',
+                    'https://cdn.record.com.br/wp-content/uploads/2020/09/25151355/20156.jpeg',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                <h3>Enola Holmes: O caso do marquês desaparecido</h3>
+                <span class="genero">Aventura</span>
+                <p class="descricao">No seu aniversário, Enola foge para Londres para encontrar sua mãe desaparecida, ela precisa decifrar pistas ocultas enquanto foge de seus irmãos, Sherlock e Mycroft, a jovem acaba se envolvendo no resgate de um marquês e na luta por sua liberdade.</p>
+            </div>
+        </div>
+    </section>
+
+    
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Déjà Vu Literário. Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>

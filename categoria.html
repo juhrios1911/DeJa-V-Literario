@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categorias | Déjà Vu Literário</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styleCateg.css">
+    <script src="index.js"></script>
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">DEJÁ VU LITERÁRIO</div>
+    <ul class="nav-links">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="categoria.html" class="ativo">Categorias</a></li>
+        <li><a href="perfil.html">Meu perfil</a></li>
+        <li><a href="quemsomos.html">Quem somos</a></li>
+    </ul>
+    <a href="index.html" class="nav-btn">Sair</a>
+</nav>
+
+<main class="categoria-main">
+
+    <!-- ================== FILTROS ================== -->
+    <div class="filtros">
+        <a href="romance.html" class="filtro">Romance</a>
+        <a href="ficçao.html" class="filtro">Ficção</a>
+        <a href="suspense.html" class="filtro">Suspense</a>
+        <a href="aventura.html" class="filtro">Aventura</a>
+       
+    </div>
+
+    <!-- ================== livros ================== -->
+    <section id="romance">
+        <h2> Mais comentado </h2>
+        <div class="grid-series">
+            <!-- 10 livros simulados -->
+
+            <div class="card-serie"><!--LIVRO 1-->
+                <div class="overlay-class"></div>
+                <img src="https://i.pinimg.com/originals/61/89/b0/6189b07d4f5e6ee37980d9a9b89cf9e9.jpg" alt="livro">
+                <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'Por Lugares Incriveis',
+                    '39,90',
+                    'https://i.pinimg.com/originals/61/89/b0/6189b07d4f5e6ee37980d9a9b89cf9e9.jpg',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'Por Lugares Incriveis',
+                    '39,90',
+                    'https://i.pinimg.com/originals/61/89/b0/6189b07d4f5e6ee37980d9a9b89cf9e9.jpg',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>   
+                <h3>Por Lugares Incriveis</h3>
+                <span class="genero">Romance</span>
+                <p class="descricao">R$ 39,90</p>
+            </div>
+
+            <div class="card-serie"><!--LIVRO 2-->
+                <div class="overlay-class"></div>
+                <img src="https://tse3.mm.bing.net/th/id/OIP.ua5QSTrio6fddsfo6yHWFAHaHa?cb=defcache2defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="LIVRO">
+                 <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'A Paciente Silenciosa',
+                    '69,90',
+                    'https://tse3.mm.bing.net/th/id/OIP.ua5QSTrio6fddsfo6yHWFAHaHa?cb=defcache2defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'A Paciente Silenciosa',
+                    '69,90',
+                    'https://tse3.mm.bing.net/th/id/OIP.ua5QSTrio6fddsfo6yHWFAHaHa?cb=defcache2defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div> 
+                <h3>A Paciente Silenciosa</h3>
+                <span class="genero">Ficção</span>
+                <p class="descricao">R$ 69,90</p>
+            </div>
+
+            <div class="card-serie"><!--LIVRO 3-->
+                <div class="overlay-class"></div>
+                <img src="https://assets.melhorescola.com.br/20241022193741454.jpg" alt="livro">
+                 <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'A Culpa é das Estrelas',
+                    '79,90',
+                    'https://assets.melhorescola.com.br/20241022193741454.jpg',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'A Culpa é das Estrelas',
+                    '79,90',
+                    'https://assets.melhorescola.com.br/20241022193741454.jpg',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                <h3>A Culpa é das Estrelas</h3>
+                <span class="genero">Romance</span>
+                <p class="descricao">R$ 79,90</p>
+            </div>
+
+            <div class="card-serie"><!--LIVRO 4-->
+                <div class="overlay-class"></div>
+                <img src="https://tse4.mm.bing.net/th/id/OIP.Y99Gk2buifHF0Llko69d1QHaFj?cb=defcache2defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="livro">
+                  <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'Mentirosos',
+                    '39,90',
+                    'https://tse4.mm.bing.net/th/id/OIP.Y99Gk2buifHF0Llko69d1QHaFj?cb=defcache2defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'Mentirosos',
+                    '39,90',
+                    'https://tse4.mm.bing.net/th/id/OIP.Y99Gk2buifHF0Llko69d1QHaFj?cb=defcache2defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                <h3>Mentirosos</h3>
+                <span class="genero">Suspense</span>
+                <p class="descricao">R$ 39,90</p>
+            </div>
+
+           <div class="card-serie"><!--LIVRO 5-->
+                <div class="overlay-class"></div>
+                <img src="https://cdn.culturagenial.com/imagens/garota-exemplar-cke.jpg" alt="livro">
+                  <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'Garota Exemplar',
+                    '69,90',
+                    'https://cdn.culturagenial.com/imagens/garota-exemplar-cke.jpg',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'Garota Exemplar',
+                    '69,90',
+                    'https://cdn.culturagenial.com/imagens/garota-exemplar-cke.jpg',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                <h3>Garota Exemplar</h3>
+                <span class="genero">Suspense</span>
+                <p class="descricao">R$ 69,90</p>
+            </div>
+
+           
+        </div>
+    </section>
+
+    <!-- ================== OUTRAS CATEGORIAS ================== -->
+    <!-- Você pode copiar o bloco acima e mudar o ID e livros para cada categoria: Ficção Científica, Terror, etc. -->
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Déjà Vu Literário. Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>

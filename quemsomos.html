@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quem Somos - Dejà Vu Literário</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="somos.css">
+    </head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Dejà Vu Literário</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="categoria.html">categoria</a></li>
+            <li><a href="quemsomos.html">Quem Somos</a></li>
+            <li><a href="perfil.html">Meu perfil</a></li>
+        </ul>
+        <a href="#contato" class="nav-btn">Contato</a>
+    </nav>
+
+    <section class="hero" style="height: 60vh;">
+        <div class="hero-text">
+            <h1>Nossa <span>História</span></h1>
+            <p style="color: var(--primary); font-weight: 600;">Duas estudantes de T.I pela Águia Sistemas, treinando e aprendendo a programação HTML e CSS .</p>
+        </div>
+        <div class="hero-logo-right">
+            <img src="logo.png" alt="Logo">
+        </div>
+    </section>
+
+    <section class="split-section">
+        <div class="text-block">
+            <h2>Sobre o Projeto</h2>
+            <p>O Dejà Vu Literário nasceu da vontade de criar um refúgio para leitores. Acreditamos que um bom livro nunca é lido uma única vez; ele é revivido em cada lembrança e em cada conversa compartilhada.</p>
+            <br>
+            <p><strong>E-mail:</strong> contato@dejavuliterario.com.br</p>
+            <p><strong>WhatsApp:</strong> (42) 98765-4321</p>
+        </div>
+        <div class="stats">
+            <div class="stat">
+                <h3>+500</h3>
+                <p>Resenhas</p>
+            </div>
+            <div class="stat">
+                <h3>10k</h3>
+                <p>Leitores</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="glass-section" id="sugestoes">
+        <h2 style="text-align: center; margin-bottom: 50px; font-family: 'Georgia', serif; font-size: 2.5rem; color: var(--primary);">Nossas Sugestões</h2>
+        <div class="grid-books">
+            <!--LIVRO 1-->
+            <div class="card">
+                <div class="img-hold">
+                    <img src="https://tse3.mm.bing.net/th/id/OIP.b0JOc4oKeIMIfIBqf3JdOQHaFj?cb=defcache2defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Livro 1">
+                    <div class="card-overlay">
+                    
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'Todo esse tempo',
+                    '39,90',
+                    'https://tse3.mm.bing.net/th/id/OIP.b0JOc4oKeIMIfIBqf3JdOQHaFj?cb=defcache2defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                </div>
+                <h3>Todo esse tempo</h3>
+                <p style="color: var(--gray);">Romance</p>
+            </div>
+
+            <div class="card"> <!--LIVRO 2-->
+                <div class="img-hold">
+                    <img src="https://m.media-amazon.com/images/I/91ETm9i7AAL._SL1500_.jpg" alt="Livro 2">
+                    <div class="card-overlay">
+                
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'O Silêncio dos Inocentes',
+                    '79,90',
+                    'https://m.media-amazon.com/images/I/91ETm9i7AAL._SL1500_.jpg',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div> 
+                </div>
+                <h3>O Silêncio dos Inocentes</h3>
+                <p style="color: var(--gray);">Suspense</p>
+            </div>
+
+            <div class="card"><!--Livro 3-->
+                <div class="img-hold">
+                    <img src="https://cdn.record.com.br/wp-content/uploads/2020/09/25151355/20156.jpeg" alt="Livro 3">
+                    <div class="card-overlay">
+                   
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'Enola Holmes: O caso do marquês desaparecido',
+                    '54,00',
+                    'https://cdn.record.com.br/wp-content/uploads/2020/09/25151355/20156.jpeg',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                </div>
+                <h3>Enola Holmes: O caso do marquês desaparecido</h3>
+                <p style="color: var(--gray);">Aventura</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer id="contato">
+        <div class="cta-dark">
+            <div class="form-box">
+                <h2>Fale com a Gente</h2>
+                <p>Mande sua sugestão de leitura ou tire suas dúvidas.</p>
+                <form>
+                    <input type="email" placeholder="Sua sugestão" required>
+                    <button type="submit">Enviar Mensagem</button>
+                </form>
+            </div>
+        </div>
+        <p>&copy; 2024 Dejà Vu Literário. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>

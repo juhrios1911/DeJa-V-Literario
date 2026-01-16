@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meu Perfil | Dejá Vu Literário</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <nav class="navbar">
+      <div class="logo">DEJÁ VU LITERÁRIO</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="categoria.html">Categorias</a></li>
+        <li><a href="perfil.html">Meu perfil</a></li>
+        <li><a href="quemsomos.html">Quem somos</a></li>
+      </ul>
+      <a href="index.html" class="nav-btn">Sair</a>
+    </nav>
+
+    <main class="perfil-main">
+      <header class="section-title" style="padding: 0 10%; margin-bottom: 40px">
+        <mark>Área do Leitor</mark>
+        <h1>Minha <span>Biblioteca</span></h1>
+        <div class="line"></div>
+      </header>
+
+      <section class="glass-section">
+        <div class="grid-books">
+          <!-- LENDO AGORA (fixo por enquanto) -->
+          <div class="card">
+            <div class="card-content">
+              <h3 class="perfil-subtitulo">
+                <i class="fas fa-book-open"></i> Lendo Agora
+              </h3>
+              <h4 style="color: var(--primary)">O Poder da IA</h4>
+              <p>Progresso: <strong>65%</strong></p>
+            </div>
+          </div>
+
+          <!-- COMPRADOS -->
+          <div class="card">
+            <div class="card-content">
+              <h3 class="perfil-subtitulo">
+                <i class="fas fa-check-circle"></i> Já Comprados
+              </h3>
+
+              <!-- IMPORTANTE: ID correto -->
+              <div id="lista-comprados"></div>
+            </div>
+          </div>
+
+          <!-- SALVOS -->
+          <div class="card">
+            <div class="card-content">
+              <h3 class="perfil-subtitulo">
+                <i class="fas fa-bookmark"></i> Salvos
+              </h3>
+
+              <!-- IMPORTANTE: LISTA COMEÇA VAZIA -->
+              <div class="lista-salvos" id="lista-salvos"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Dejá Vu Literário. Design by AI.</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="index.js"></script>
+
+    <!-- CHAMADA OBRIGATÓRIA -->
+    <script>
+      carregarPerfil();
+    </script>
+  </body>
+</html>

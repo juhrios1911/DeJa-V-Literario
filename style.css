@@ -1,0 +1,233 @@
+:root {
+    /* Paleta DeJá Vu Literário */
+    --bg: #F5F5DC;           /* Creme Papel */
+    --card-bg: #ffffff;      /* Branco Puro */
+    --primary: #4B3621;      /* Marrom Couro */
+    --accent: #D4AF37;       /* Dourado Suave */
+    --text: #2C1E14;         /* Marrom Leitura */
+    --gray: #8B5E3C;         /* Bronze/Marrom suave */
+    --white: #ffffff;
+}
+
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+    font-family: 'Poppins', sans-serif; 
+}
+
+body { 
+    background: var(--bg); 
+    color: var(--text); 
+    overflow-x: hidden; 
+    scroll-behavior: smooth; 
+}
+
+/* =========================================
+   NAVBAR & HERO (Mantidos conforme padrão)
+   ========================================= */
+.navbar {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 20px 5%; position: fixed; width: 100%; z-index: 1000;
+    background: rgba(245, 245, 220, 0.9); backdrop-filter: blur(15px);
+    border-bottom: 1px solid rgba(75, 54, 33, 0.1);
+}
+
+.logo { font-weight: 800; font-size: 1.5rem; letter-spacing: 2px; color: var(--primary); text-transform: uppercase; }
+
+.nav-links { display: flex; list-style: none; gap: 25px; }
+.nav-links a { text-decoration: none; color: var(--primary); font-size: 0.85rem; font-weight: 600; text-transform: uppercase; transition: 0.3s; }
+.nav-links a:hover { color: var(--accent); }
+
+.nav-btn { background: var(--primary); color: var(--bg); padding: 10px 20px; border-radius: 5px; text-decoration: none; font-weight: 600; font-size: 0.8rem; transition: 0.3s; }
+
+.hero { height: 100vh; display: flex; align-items: center; justify-content: space-between; padding: 0 10%; background: radial-gradient(circle at 80% 20%, #fffbf0 0%, #F5F5DC 100%); }
+.hero-text h1 { font-size: clamp(3rem, 8vw, 5rem); font-weight: 800; line-height: 1.1; margin: 20px 0; color: var(--primary); }
+.hero-text h1 span { color: transparent; -webkit-text-stroke: 1px var(--primary); }
+.hero-logo-right img { max-width: 350px; height: auto; filter: drop-shadow(0 10px 20px rgba(75, 54, 33, 0.1)); }
+
+/* =========================================
+   LIVROS & GRID (Interatividade funcional)
+   ========================================= */
+.glass-section { padding: 100px 10%; background: #fffcf5; }
+.grid-books { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+
+.card { background: var(--card-bg); padding: 20px; border-radius: 12px; border: 1px solid rgba(75, 54, 33, 0.1); transition: 0.4s; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+.card:hover { border-color: var(--accent); transform: translateY(-10px); box-shadow: 0 15px 30px rgba(75, 54, 33, 0.1); }
+
+.img-hold { height: 380px; position: relative; border-radius: 8px; margin-bottom: 15px; overflow: hidden; border-bottom: 4px solid var(--accent); }
+.img-hold img { width: 100%; height: 100%; object-fit: cover; transition: 0.5s; }
+.card:hover .img-hold img { transform: scale(1.1); }
+
+.card-overlay { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(75, 54, 33, 0.85); display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 12px; opacity: 0; transition: 0.4s; }
+.card:hover .card-overlay { opacity: 1; }
+
+.overlay-btn { width: 70%; padding: 10px; text-decoration: none; font-size: 0.75rem; font-weight: bold; text-transform: uppercase; text-align: center; border-radius: 4px; transition: 0.3s; }
+.btn-buy { background: var(--accent); color: var(--primary); }
+.btn-save { border: 1px solid var(--white); color: var(--white); }
+.btn-read { background: var(--white); color: var(--primary); }
+
+/* =========================================
+   SEÇÃO QUEM SOMOS (IGUAL À IMAGEM)
+   ========================================= */
+.split-section {
+    background-color: var(--primary);
+    padding: 100px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--bg);
+}
+
+.text-block h2 {
+    font-family: 'Georgia', serif; /* Fonte com serifa conforme imagem */
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.text-block p {
+    color: var(--bg);
+    opacity: 0.7;
+    max-width: 480px;
+    font-size: 1.1rem;
+    line-height: 1.5;
+}
+
+.stats {
+    display: flex;
+    gap: 80px;
+}
+
+.stat h3 {
+    color: var(--accent);
+    font-size: 4rem;
+    font-family: 'Georgia', serif;
+    margin-bottom: 0;
+}
+
+.stat p {
+    color: var(--bg);
+    opacity: 0.8;
+    font-size: 1.1rem;
+    text-transform: capitalize;
+}
+
+/* =========================================
+   SEÇÃO CADASTRO (IGUAL À IMAGEM)
+   ========================================= */
+.cta-dark {
+    background-color: var(--bg);
+    padding: 100px 10%;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.form-box {
+    background: var(--white);
+    width: 100%;
+    max-width: 1100px;
+    padding: 60px;
+    border-radius: 20px; /* Bordas arredondadas da imagem */
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.04);
+    text-align: center;
+    border: none; /* Removida borda para flutuar melhor */
+}
+
+.form-box h2 {
+    font-family: 'Georgia', serif;
+    font-size: 2.5rem;
+    color: #1a1a1a;
+    margin-bottom: 15px;
+}
+
+.form-box p {
+    color: var(--gray);
+    font-size: 1.2rem;
+    margin-bottom: 45px;
+}
+
+.form-box form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.form-box input[type="email"] {
+    width: 300px;
+    padding: 18px 25px;
+    border: 1px solid #e8e8e8;
+    border-radius: 10px;
+    background-color: #fcfcfc;
+    font-size: 1rem;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-box input[type="email"]:focus {
+    border-color: var(--accent);
+}
+
+.form-box button[type="submit"] {
+    background-color: var(--primary);
+    color: var(--white);
+    padding: 18px 45px;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form-box button[type="submit"]:hover {
+    background-color: #2C1E14;
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   FOOTER
+   ========================================= */
+footer {
+    background-color: var(--bg);
+    padding: 0 0 60px 0;
+    text-align: center;
+    color: var(--gray);
+    font-size: 0.9rem;
+}
+.btn-glow {
+    background: var(--primary); 
+    color: var(--white);
+    border: none; 
+    padding: 15px 30px; 
+    border-radius: 4px;
+    font-weight: bold; 
+    cursor: pointer; 
+    transition: 0.4s;
+    box-shadow: 0 10px 20px rgba(75, 54, 33, 0.2);
+}
+.btn-glow:hover { background: var(--accent); transform: translateY(-3px); }
+
+.btn-outline { 
+    background: transparent; 
+    border: 1px solid var(--primary); 
+    color: var(--primary); 
+    padding: 15px 30px; 
+    margin-left: 15px; 
+    border-radius: 4px; 
+    cursor: pointer; 
+    font-weight: bold;
+    transition: 0.3s;
+}
+.btn-outline:hover { background: rgba(75, 54, 33, 0.05); }
+
+/* Cores padrão (Modo Claro) */
+:root {
+    --bg-color: #ffffff;
+    --text-color: #333333;
+    --card-bg: #f4f4f4;
+    --accent-color: #6a1b9a; /* Um roxo literário */
+}
+
+

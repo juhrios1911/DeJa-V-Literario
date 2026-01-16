@@ -1,0 +1,130 @@
+:root {
+    --bg: #F5F5DC;
+    --card-bg: #ffffff;
+    --primary: #4B3621;
+    --accent: #D4AF37;
+    --text: #2C1E14;
+    --gray: #8B5E3C;
+    --white: #ffffff;
+    --glass: rgba(255, 255, 255, 0.4);
+}
+
+/* ================= RESET & BASE ================= */
+* { margin:0; padding:0; box-sizing:border-box; }
+body { 
+    font-family:'Poppins', sans-serif; 
+    background: var(--bg); 
+    color: var(--text); 
+    line-height: 1.6;
+}
+
+/* ================= NAVBAR ================= */
+.navbar { 
+    padding: 20px 8%; 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    background: var(--white);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position: fixed;
+    top: 0; width: 100%; z-index: 1000;
+}
+.logo { font-weight: 800; color: var(--primary); letter-spacing: 1px; }
+.nav-links { list-style: none; display: flex; gap: 25px; }
+.nav-links a { text-decoration: none; color: var(--text); font-weight: 500; transition: 0.3s; }
+.nav-links a:hover { color: var(--accent); }
+
+/* ================= SEÇÃO GLASS (Efeito Vidro) ================= */
+.glass-section {
+    max-width: 1100px;
+    margin: 120px auto 50px;
+    padding: 40px;
+    background: var(--glass);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+}
+
+.section-title { text-align: center; margin-bottom: 40px; }
+.section-title h2 { font-size: 2.5rem; color: var(--primary); font-weight: 800; }
+.section-title p { color: var(--gray); font-style: italic; }
+.line { 
+    width: 60px; height: 4px; background: var(--accent); 
+    margin: 15px auto; border-radius: 2px; 
+}
+
+/* ================= GRID DE LIVROS ================= */
+.grid-books {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* ================= CARD DOS MAIS LIDOS ================= */
+.card {
+    background: var(--card-bg);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+}
+
+.card:hover { transform: translateY(-10px); }
+
+.img-hold {
+    position: relative;
+    height: 380px;
+    overflow: hidden;
+}
+
+.img-hold img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+/* OVERLAY NO CARD (Botão Comprar ao passar o mouse) */
+.card-overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(43, 30, 20, 0.8); /* Cor marrom com transparência */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: 0.4s ease;
+}
+
+.card:hover .card-overlay { opacity: 1; }
+.card:hover .img-hold img { transform: scale(1.1); }
+
+.card-content { padding: 20px; text-align: center; }
+.rank-badge { font-size: 0.9rem; margin-bottom: 10px; text-transform: uppercase; }
+.card-content h3 { font-size: 1.2rem; color: var(--primary); margin-bottom: 8px; }
+.card-content span { font-weight: 800; color: var(--accent); font-size: 1.1rem; }
+
+/* ================= BOTÕES ================= */
+.overlay-btn {
+    padding: 12px 25px;
+    background: var(--accent);
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 30px;
+    transition: 0.3s;
+    display: inline-block;
+}
+
+.overlay-btn:hover {
+    background: var(--white);
+    color: var(--primary);
+    transform: scale(1.05);
+}
+
+/* ================= RESPONSIVO ================= */
+@media (max-width: 768px) {
+    .glass-section { margin: 100px 15px; padding: 20px; }
+    .section-title h2 { font-size: 1.8rem; }
+    .img-hold { height: 300px; }
+}

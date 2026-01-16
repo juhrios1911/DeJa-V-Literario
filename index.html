@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dejá Vu Literário | Explore o Digital</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="index.js"></script>
+
+</head>
+
+<body>
+    <!--INICIO-->
+    <nav class="navbar">
+        <div class="logo">DEJÁ VU LITERÁRIO</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="categoria.html">Categorias</a></li>
+            <li><a href="perfil.html">Meu perfil</a></li>
+            <li><a href="quemsomos.html">Quem somos</a></li>
+            <div class="search-container">
+
+</div>
+        </ul>
+        <a href="cadastro.html" class="nav-btn">Cadastre-se</a>
+       
+    </nav>
+
+    <header class="hero">
+        <div class="hero-text">
+            <mark>Premium E-books</mark>
+            <h1>Leitura sem <br><span>limites físicos.</span></h1>
+            <p>A plataforma definitiva para mentes inquietas. Baixe, leia e evolua em qualquer dispositivo.</p>
+            <div class="actions" style="margin-top: 10px;">
+                <a href="recomendacoes.html" class="btn-glow"
+                    style="text-decoration: none; display: inline-flex; align-items: center; justify-content: center;">
+                    Talvez você goste
+                </a>
+                <a href="maislidos.html" class="btn-outline"
+                    style="text-decoration: none; display: inline-flex; align-items: center; justify-content: center;">
+                    Mais lidos
+                </a>
+
+
+            </div>
+        </div>
+        <!--LOGO-->
+        <div class="hero-logo-right">
+            <img src="logo.png" alt="Logo Dejá Vu">
+        </div>
+    </header>
+
+    <section class="glass-section">
+        <div class="section-title">
+            <h2>Bombando agora</h2>
+            <div class="line"></div>
+        </div>
+        <!--LIVROS-->
+        <div class="grid-books">
+            <!-- LIVRO 1 -->
+            <div class="card">
+                <div class="img-hold">
+                    <img src="https://canalbooks.com.br/wp-content/uploads/2024/02/Imagens-Canal-Books-2-1-e1708047206305.png"
+                        alt="Livro">
+                    <div class="card-overlay">
+                        <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                        'É assim que acaba',
+                        '57,00',
+                        'https://canalbooks.com.br/wp-content/uploads/2024/02/Imagens-Canal-Books-2-1-e1708047206305.png',
+                        'comprados')">
+                            Comprar
+                        </a>
+
+                        <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                        'É assim que acaba',
+                        '57,00',
+                        'https://canalbooks.com.br/wp-content/uploads/2024/02/Imagens-Canal-Books-2-1-e1708047206305.png',
+                        'salvos')">
+                            Salvar
+                        </a>
+
+                        <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3>É assim que acaba</h3>
+                    <span>R$57,00</span>
+                </div>
+            </div>
+
+            <!-- LIVRO 2 -->
+            <div class="card">
+                <div class="img-hold">
+                    <img src="https://canalbooks.com.br/wp-content/uploads/2024/02/Imagens-Canal-Books-23.png"
+                        alt="Livro">
+                    <div class="card-overlay">
+                        <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                        'É assim que começa',
+                        '65,00',
+                        'https://canalbooks.com.br/wp-content/uploads/2024/02/Imagens-Canal-Books-23.png',
+                        'comprados')">
+                            Comprar
+                        </a>
+
+                        <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                        'É assim que começa',
+                        '65,00',
+                        'https://canalbooks.com.br/wp-content/uploads/2024/02/Imagens-Canal-Books-23.png',
+                        'salvos')">
+                            Salvar
+                        </a>
+
+                        <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3>É assim que começa</h3>
+                    <span>R$65,00</span>
+                </div>
+            </div>
+
+            <!-- LIVRO 3 -->
+            <div class="card">
+                <div class="img-hold">
+                    <img src="https://readandblog.com/wp-content/uploads/2023/08/variety-book-cover-2-988x1024.jpeg"
+                        alt="Livro">
+                    <div class="card-overlay">
+                        <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                        'Verity',
+                        '49,90',
+                        'https://readandblog.com/wp-content/uploads/2023/08/variety-book-cover-2-988x1024.jpeg',
+                        'comprados')">
+                            Comprar
+                        </a>
+
+                        <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                        'Verity',
+                        '49,90',
+                        'https://readandblog.com/wp-content/uploads/2023/08/variety-book-cover-2-988x1024.jpeg',
+                        'salvos')">
+                            Salvar
+                        </a>
+
+                        <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3>Verity</h3>
+                    <span>R$49,90</span>
+                </div>
+            </div>
+
+            <div class="card"><!--LIVRO 4-->
+                <div class="img-hold">
+                    <img src="https://i.pinimg.com/736x/c9/58/0d/c9580def5ef0ae6ff6e39d468fe420bd.jpg" alt="Livro">
+            <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'Até o verão terminar',
+                    '52,00',
+                    'https://i.pinimg.com/736x/c9/58/0d/c9580def5ef0ae6ff6e39d468fe420bd.jpg',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'Até o verão terminar',
+                    '52,00',
+                    'https://i.pinimg.com/736x/c9/58/0d/c9580def5ef0ae6ff6e39d468fe420bd.jpg',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>   
+                </div>
+                <div class="card-content">
+                    <h3>Até o verão terminar</h3>
+                    <span>R$52,00</span>
+                </div>
+            </div>
+            <div class="card"><!--LIVRO 5-->
+                <div class="img-hold">
+                    <img src="https://cdn.dooca.store/81243/products/haybdgolpzconyzjxebluvkms4i7ijadeztv_640x640+fill_ffffff.jpg?v=1671033174&webp=0"
+                        alt="Livro">
+                    <div class="card-overlay">
+                        <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                        'A Vida Invisível de Addie Larue',
+                        '89,90',
+                        'https://cdn.dooca.store/81243/products/haybdgolpzconyzjxebluvkms4i7ijadeztv_640x640+fill_ffffff.jpg?v=1671033174&webp=0',
+                        'comprados')">
+                            Comprar
+                        </a>
+
+                        <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                        'A Vida Invisível de Addie Larue',
+                        '89,90',
+                        'https://cdn.dooca.store/81243/products/haybdgolpzconyzjxebluvkms4i7ijadeztv_640x640+fill_ffffff.jpg?v=1671033174&webp=0',
+                        'salvos')">
+                            Salvar
+                        </a>
+
+                        <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                    </div> 
+                </div>
+                <div class="card-content">
+                    <h3>A Vida Invisível de Addie Larue</h3>
+                    <span>R$89,90</span>
+                </div>
+            </div>
+            <div class="card"><!--LIVRO 6-->
+                <div class="img-hold">
+                    <img src="https://garimpandolivrosemoferta.com/blog/wp-content/uploads/2024/07/resenha-os-sete-maridos-de-evelyn-hugo-983x655.jpg"
+                        alt="Livro">
+                    <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'Os Setes Maridos de Evelyn Hugo',
+                    '45,00',
+                    'https://garimpandolivrosemoferta.com/blog/wp-content/uploads/2024/07/resenha-os-sete-maridos-de-evelyn-hugo-983x655.jpg',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'Os Setes Maridos de Evelyn Hugo',
+                    '45,00',
+                    'https://garimpandolivrosemoferta.com/blog/wp-content/uploads/2024/07/resenha-os-sete-maridos-de-evelyn-hugo-983x655.jpg',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3>Os Setes Maridos de Evelyn Hugo</h3>
+                    <span>R$45,00</span>
+                </div>
+            </div>
+            <div class="card"><!--LIVRO 7-->
+                <div class="img-hold">
+                    <img src="https://i0.wp.com/resenhandosonhos.com/wp-content/uploads/2019/09/todasassuasimperfeicoes-3-1.jpg?resize=768%2C512&ssl=1"
+                        alt="Livro">
+                    <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'Todas as suas Imperfeições',
+                    '39,90',
+                    'https://i0.wp.com/resenhandosonhos.com/wp-content/uploads/2019/09/todasassuasimperfeicoes-3-1.jpg?resize=768%2C512&ssl=1',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'Todas as suas Imperfeições',
+                    '39,90',
+                    'https://i0.wp.com/resenhandosonhos.com/wp-content/uploads/2019/09/todasassuasimperfeicoes-3-1.jpg?resize=768%2C512&ssl=1',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3>Todas as suas Imperfeições</h3>
+                    <span>R$39,90</span>
+                </div>
+            </div>
+            <div class="card"><!--LIVRO 8-->
+                <div class="img-hold">
+                    <img src="https://th.bing.com/th/id/R.6f424e738a0a7883087c806a7f725d39?rik=ySH3t3pbRp3Twg&riu=http%3a%2f%2fmanualgeek.com.br%2fwp-content%2fuploads%2f2021%2f02%2fWhatsApp-Image-2021-02-25-at-20.08.12.jpeg&ehk=lyahAcV5fXj30ftcO6R44mV6eSvBeXYAPeTJaCNyJ0M%3d&risl=&pid=ImgRaw&r=0"
+                        alt="Livro">
+                    <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'Todo esse tempo',
+                    '39,90',
+                    'https://th.bing.com/th/id/R.6f424e738a0a7883087c806a7f725d39?rik=ySH3t3pbRp3Twg&riu=http%3a%2f%2fmanualgeek.com.br%2fwp-content%2fuploads%2f2021%2f02%2fWhatsApp-Image-2021-02-25-at-20.08.12.jpeg&ehk=lyahAcV5fXj30ftcO6R44mV6eSvBeXYAPeTJaCNyJ0M%3d&risl=&pid=ImgRaw&r=0',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'Todo esse tempo',
+                    '39,900',
+                    'https://th.bing.com/th/id/R.6f424e738a0a7883087c806a7f725d39?rik=ySH3t3pbRp3Twg&riu=http%3a%2f%2fmanualgeek.com.br%2fwp-content%2fuploads%2f2021%2f02%2fWhatsApp-Image-2021-02-25-at-20.08.12.jpeg&ehk=lyahAcV5fXj30ftcO6R44mV6eSvBeXYAPeTJaCNyJ0M%3d&risl=&pid=ImgRaw&r=0',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                </div>
+                <div class="card-content">
+                    <h3>Todo esse tempo</h3>
+                    <span>R$39,90</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--QUEM SOMOS-->
+    <section id="sobre" class="split-section">
+        <div class="text-block">
+            <h2>Quem Somos</h2>
+            <p>Não somos uma livraria. Somos uma curadoria de conhecimento. Selecionamos apenas o que importa para sua
+                carreira e vida pessoal.</p>
+        </div>
+        <div class="stats">
+            <div class="stat">
+                <h3>+50k</h3>
+                <p>Leitores</p>
+            </div>
+            <div class="stat">
+                <h3>12k</h3>
+                <p>Títulos</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="cadastro" class="cta-dark">
+        <div class="form-box">
+            <h2>Pronto para começar?</h2>
+            <p>Crie sua conta e ganhe 1 e-books gratuitos hoje.</p>
+            <form>
+                <input type="email" placeholder="Seu e-mail">
+                <a href="cadastro.html" class="nav-btn">Cadastrar</a>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Dejá Vu Literário. Design by AI.</p>
+    </footer>
+
+    <script src="index.js"></script>
+
+</body>
+
+</html>

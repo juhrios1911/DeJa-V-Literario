@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sugestões para Você | Dejá Vu Literário</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="recomen.css">
+</head>
+<body>
+    <p id="subtitulo-recomendacao">Baseado nos seus livros salvos e comprados</p>
+    </body>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">DEJÁ VU LITERÁRIO</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="perfil.html">Meu perfil</a></li>
+            <li><a href="quemsomos.html">Quem somos</a></li>
+        </ul>
+    </nav>
+
+    <section class="glass-section" style="margin-top: 100px;">
+        <div class="section-title">
+            <h2 id="titulo-recomendacao">Analisando seu gosto...</h2>
+            <p id="subtitulo-recomendacao" style="color: #ccc;">Baseado nos seus livros salvos e comprados</p>
+            <div class="line"></div>
+        </div>
+
+        <div id="grid-recomendacoes" class="grid-books"></div>
+    </section>
+
+    <script src="index.js"></script>
+    <script>
+        // Executa assim que a página carrega
+        window.onload = mostrarRecomendacoes;
+    </script>
+</body>
+</html>

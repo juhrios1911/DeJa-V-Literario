@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mais Lidos | Dejá Vu Literário</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="lidos.css"> </head>
+<body>
+    <nav class="navbar">
+        <div class="logo">DEJÁ VU LITERÁRIO</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="categoria.html">Categorias</a></li>
+            <li><a href="perfil.html">Meu perfil</a></li>
+            <li><a href="quemsomos.html">Quem somos</a></li>
+        </ul>
+    </nav>
+
+    <section class="glass-section" style="margin-top: 100px;">
+        <div class="section-title">
+            <h2>Os Favoritos da Galera</h2>
+            <p>Os títulos que não saem das mãos dos nossos leitores.</p>
+            <div class="line"></div>
+        </div>
+
+        <div class="grid-books">
+            <div class="card">
+                <div class="img-hold">
+                    <img src="https://www.estantediagonal.com.br/wp-content/uploads/2022/06/IMG_1177.jpg" alt="Livro">
+                    <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'A Biblioteca da Meia-Noite',
+                    '45,00',
+                    'https://www.estantediagonal.com.br/wp-content/uploads/2022/06/IMG_1177.jpg',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'A Biblioteca da Meia-Noite',
+                    '45,00',
+                    'https://www.estantediagonal.com.br/wp-content/uploads/2022/06/IMG_1177.jpg',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                </div>
+                <div class="card-content">
+                    <div class="rank-badge" style="color: #D4AF37; font-weight: bold;">#1 Top Leitura</div>
+                    <h3>A Biblioteca da Meia-Noite</h3>
+                    <span>R$45,00</span>
+                </div>
+            </div>
+                <!--LIVRO 2-->
+            <div class="card">
+                <div class="img-hold">
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.pJQfG29ONfrw3xhMh2QzowHaHa?cb=defcache2defcache=1&w=800&h=800&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Livro">
+                    <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'O conto da Aia',
+                    '52,00',
+                    'https://tse1.mm.bing.net/th/id/OIP.pJQfG29ONfrw3xhMh2QzowHaHa?cb=defcache2defcache=1&w=800&h=800&rs=1&pid=ImgDetMain&o=7&rm=3',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'O conto da Aia',
+                    '52,00',
+                    'https://tse1.mm.bing.net/th/id/OIP.pJQfG29ONfrw3xhMh2QzowHaHa?cb=defcache2defcache=1&w=800&h=800&rs=1&pid=ImgDetMain&o=7&rm=3',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                </div>
+                <div class="card-content">
+                    <div class="rank-badge" style="color: #D4AF37; font-weight: bold;">#2 Top Leitura</div>
+                    <h3>O conto da Aia</h3>
+                    <span>R$52,00</span>
+                </div>
+            </div>
+
+            </div>
+
+        <div style="text-align: center; margin-top: 50px;">
+            <a href="index.html" class="overlay-btn" style="background: #4B3621; color: white; padding: 15px 30px;">Voltar para o Início</a>
+        </div>
+    </section>
+
+    <script src="index.js"></script>
+</body>
+</html>

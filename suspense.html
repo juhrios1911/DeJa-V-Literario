@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categorias | Déjà Vu Literário</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="romance.css">
+     <script src="index.js"></script>
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">DEJÁ VU LITERÁRIO</div>
+    <ul class="nav-links">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="categoria.html" class="ativo">Categorias</a></li>
+        <li><a href="perfil.html">Meu perfil</a></li>
+        <li><a href="quemsomos.html">Quem somos</a></li>
+    </ul>
+    <a href="categoria.html" class="nav-btn">Sair</a>
+</nav>
+
+<main class="categoria-main">
+
+    <!-- ================== FILTROS ================== -->
+    <div class="filtros">
+        <a href="romance.html" class="filtro">Romance</a>
+        <a href="ficçao.html" class="filtro">Ficção</a>
+        <a href="suspense.html" class="filtro">Suspense</a>
+        <a href="aventura.html" class="filtro">Aventura</a>
+    </div>
+
+    <!-- ================== SUSPENSE ================== -->
+    <section id="Suspense">
+        <h2>Suspense</h2>
+        <div class="grid-series">
+            <!-- 10 livros simulados -->
+            <div class="card-serie"> <!--LIVRO 1-->
+                <img src="https://readandblog.com/wp-content/uploads/2023/08/variety-book-cover-2-988x1024.jpeg" alt="Verity">
+                 <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'Verity',
+                    '49,90',
+                    'https://readandblog.com/wp-content/uploads/2023/08/variety-book-cover-2-988x1024.jpeg',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'Verity',
+                    '49,90',
+                    'https://readandblog.com/wp-content/uploads/2023/08/variety-book-cover-2-988x1024.jpeg',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div> 
+    
+                <h3>Verity</h3>
+                <span class="genero">Suspense</span>
+                <p class="descricao">Lowen é contratada para terminar os livros de uma autora famosa que está em coma, ela encontra um diário com confissões cruéis e perturbadoras sobre o passado da autora., em uma casa cheia de segredos, Lowen se envolve com o marido de Verity e teme por sua vida.</p>
+            </div>
+
+            <div class="card-serie"> <!--LIVRO 2-->
+                <img src="https://livrariapublica.com.br/capa/o-codigo-da-vinci-robert-langdon-dan-brown-pdf-B00A3CR0AI.webp" alt="O Código Da Vinci">
+                <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'O Código Da Vinci',
+                    '55,00',
+                    'https://livrariapublica.com.br/capa/o-codigo-da-vinci-robert-langdon-dan-brown-pdf-B00A3CR0AI.webp',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'O Código Da Vinci',
+                    '55,00',
+                    'https://livrariapublica.com.br/capa/o-codigo-da-vinci-robert-langdon-dan-brown-pdf-B00A3CR0AI.webp',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div> 
+                <h3>O Código Da Vinci</h3>
+                <span class="genero">Suspense</span>
+                <p class="descricao">Um assassinato no Louvre revela pistas ocultas nas obras de Leonardo da Vinci, o simbologista Robert Langdon tenta desvendar um segredo que pode abalar o cristianismo, uma sociedade secreta luta para proteger um mistério religioso guardado há milênios.</p>
+            </div>
+
+            <div class="card-serie"><!--LIVRO 3-->
+                <img src="https://cdn.culturagenial.com/imagens/garota-exemplar-cke.jpg" alt="Garota Exemplar">
+                <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'Garota Exemplar',
+                    '65,00',
+                    'https://cdn.culturagenial.com/imagens/garota-exemplar-cke.jpg',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'Garota Exemplar',
+                    '65,00',
+                    'https://cdn.culturagenial.com/imagens/garota-exemplar-cke.jpg',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div> 
+                <h3>Garota Exemplar</h3>
+                <span class="genero">Suspense</span>
+                <p class="descricao">No aniversário de casamento, Amy desaparece e seu marido, Nick, torna-se o principal suspeito, a investigação revela que o casamento perfeito era sustentado por mentiras e segredos sombrios, reviravoltas chocantes mostram que a verdadeira natureza de Amy é muito mais complexa e perigosa.</p>
+            </div>
+
+            <div class="card-serie"><!--LIVRO 4-->
+                <img src="https://th.bing.com/th/id/R.faad27a2c9d696c4bbdfd33552eb4b1e?rik=3qjb4mlnU2x16g&riu=http%3a%2f%2f1.bp.blogspot.com%2f-9mFsBrblpDE%2fUO694t6otVI%2fAAAAAAAAAvU%2fr_nEBNxtWJY%2fs1600%2fnao-conte-a-ninguem-harlan-coben.jpg&ehk=qtV2QGM2hEvpMR2qtLyWOEdD0dry9VQlzmv2cJn6oew%3d&risl=&pid=ImgRaw&r=0" alt="Não Conte a Ninguém">
+                <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'Não Conte a Ninguém',
+                    '65,00',
+                    'https://th.bing.com/th/id/R.faad27a2c9d696c4bbdfd33552eb4b1e?rik=3qjb4mlnU2x16g&riu=http%3a%2f%2f1.bp.blogspot.com%2f-9mFsBrblpDE%2fUO694t6otVI%2fAAAAAAAAAvU%2fr_nEBNxtWJY%2fs1600%2fnao-conte-a-ninguem-harlan-coben.jpg&ehk=qtV2QGM2hEvpMR2qtLyWOEdD0dry9VQlzmv2cJn6oew%3d&risl=&pid=ImgRaw&r=0',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'Não Conte a Ninguém',
+                    '65,00',
+                    'https://th.bing.com/th/id/R.faad27a2c9d696c4bbdfd33552eb4b1e?rik=3qjb4mlnU2x16g&riu=http%3a%2f%2f1.bp.blogspot.com%2f-9mFsBrblpDE%2fUO694t6otVI%2fAAAAAAAAAvU%2fr_nEBNxtWJY%2fs1600%2fnao-conte-a-ninguem-harlan-coben.jpg&ehk=qtV2QGM2hEvpMR2qtLyWOEdD0dry9VQlzmv2cJn6oew%3d&risl=&pid=ImgRaw&r=0',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div> 
+                <h3>Não Conte a Ninguém</h3>
+                <span class="genero">Suspense</span>
+                <p class="descricao">Oito anos após a morte da esposa, David recebe um e-mail sugerindo que ela está viva, ele passa a ser perseguido por assassinos e pelo FBI enquanto tenta desvendar o mistério, David mergulha em uma trama perigosa para descobrir a verdade sobre o crime do passado.</p>
+            </div>
+
+            <div class="card-serie"><!--LIVRO 5-->
+                <img src="https://m.media-amazon.com/images/I/91ETm9i7AAL._SL1500_.jpg" alt="O Silêncio dos Inocentes">
+                 <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'O Silêncio dos Inocentes',
+                    '79,90',
+                    'https://m.media-amazon.com/images/I/91ETm9i7AAL._SL1500_.jpg',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'O Silêncio dos Inocentes',
+                    '79,90',
+                    'https://m.media-amazon.com/images/I/91ETm9i7AAL._SL1500_.jpg',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div> 
+                <h3>O Silêncio dos Inocentes</h3>
+                <span class="genero">Suspense</span>
+                <p class="descricao">A agente Clarice Starling pede ajuda ao brilhante psicopata e canibal Hannibal Lecter juntos, eles tentam traçar o perfil e localizar o assassino em série Buffalo Bill, a trama foca na relação psicológica perigosa entre a agente e o prisioneiro.</p>
+            </div>
+
+            <div class="card-serie"> <!--LIVRO 6-->
+                <img src="https://4.bp.blogspot.com/-8dqI4KZc8lU/Uta15fXoc_I/AAAAAAAAAMA/8pYh0bFJ3eU/s1600/Psicose_capa.jpg" alt="Psicose">
+               <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'Psicose',
+                    '69,90',
+                    'https://4.bp.blogspot.com/-8dqI4KZc8lU/Uta15fXoc_I/AAAAAAAAAMA/8pYh0bFJ3eU/s1600/Psicose_capa.jpg',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'Psicose',
+                    '69,90',
+                    'https://4.bp.blogspot.com/-8dqI4KZc8lU/Uta15fXoc_I/AAAAAAAAAMA/8pYh0bFJ3eU/s1600/Psicose_capa.jpg',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div> 
+                <h3>Psicose</h3>
+                <span class="genero">Suspense</span>
+                <p class="descricao">Uma mulher foge com dinheiro roubado e se hospeda em um hotel isolado durante uma tempestade, ela conhece Norman Bates, o proprietário nervoso que vive sob a influência da mãe, a estadia se transforma em um pesadelo de terror e segredos psicológicos sombrios.</p>
+            </div>
+
+            <div class="card-serie"><!--LIVRO 7-->
+                <img src="https://th.bing.com/th/id/R.e75b67cdfa0575cd0451fb2e077e6ce6?rik=ZOvobUEch4ffCg&pid=ImgRaw&r=0" alt="O Colecionador">
+                <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'O Colecionador',
+                    '65,00',
+                    'https://th.bing.com/th/id/R.e75b67cdfa0575cd0451fb2e077e6ce6?rik=ZOvobUEch4ffCg&pid=ImgRaw&r=0',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'O Colecionador',
+                    '65,00',
+                    'https://th.bing.com/th/id/R.e75b67cdfa0575cd0451fb2e077e6ce6?rik=ZOvobUEch4ffCg&pid=ImgRaw&r=0',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div> 
+                <h3>O Colecionador</h3>
+                <span class="genero">Suspense</span>
+                <p class="descricao">Frederick vence na loteria e sequestra Miranda, uma jovem por quem nutre uma obsessão doentia, ele a mantém presa em um porão isolado, esperando que ela aprenda a amá-lo com o tempo, a trama alterna as visões de captor e vítima, revelando um jogo psicológico cruel e fatal.</p>
+            </div>
+
+            <div class="card-serie"><!--LIVRO 8-->
+                <img src="https://cf.shopee.com.br/file/e2b4bcc219d2205276e916f7edf83a4b" alt="O Enigma de Andrômeda">
+               <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'O Enigma de Andrômeda',
+                    '69,90',
+                    'https://cf.shopee.com.br/file/e2b4bcc219d2205276e916f7edf83a4b',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'O Enigma de Andrômeda',
+                    '69,90',
+                    'https://cf.shopee.com.br/file/e2b4bcc219d2205276e916f7edf83a4b',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                <h3>O Enigma de Andrômeda</h3>
+                <span class="genero">Suspense</span>
+                <p class="descricao">Um satélite traz para a Terra um microrganismo alienígena letal que dizima uma cidade inteira, Cientistas em um laboratório subterrâneo correm contra o tempo para conter a ameaça biológica, a equipe descobre que a sobrevivência depende de neutralizar a replicação química do vírus no sangue.</p>
+            </div>
+
+            <div class="card-serie"><!--LIVRO 9-->
+                <img src="https://tse1.mm.bing.net/th/id/OIP.KDVSAXM6yEow9AL-NMYM-gAAAA?cb=defcache2defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Pedra, Papel, Tesoura">
+               <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'Pedra, Papel, Tesoura',
+                    '65,00',
+                    'https://tse1.mm.bing.net/th/id/OIP.KDVSAXM6yEow9AL-NMYM-gAAAA?cb=defcache2defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'Pedra, Papel, Tesoura',
+                    '65,00',
+                    'https://tse1.mm.bing.net/th/id/OIP.KDVSAXM6yEow9AL-NMYM-gAAAA?cb=defcache2defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                <h3>Pedra, Papel, Tesoura</h3>
+                <span class="genero">Suspense</span>
+                <p class="descricao">Um casal em crise viaja para uma capela isolada na Escócia para tentar salvar o casamento, presos por uma nevasca, segredos sombrios e traumas do passado começam a surgir, a trama usa cartas e a condição de cegueira facial do marido para criar reviravoltas fatais.</p>
+            </div>
+
+            <div class="card-serie"><!--LIVRO 10-->
+                <img src="https://tse4.mm.bing.net/th/id/OIP.Y99Gk2buifHF0Llko69d1QHaFj?cb=defcache2defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Mentirosos">
+                <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'Mentirosos',
+                    '39,90',
+                    'https://tse4.mm.bing.net/th/id/OIP.Y99Gk2buifHF0Llko69d1QHaFj?cb=defcache2defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'Mentirosos',
+                    '39,90',
+                    'https://tse4.mm.bing.net/th/id/OIP.Y99Gk2buifHF0Llko69d1QHaFj?cb=defcache2defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                <h3>Mentirosos</h3>
+                <span class="genero">Suspense</span>
+                <p class="descricao">A rica família Sinclair mantém uma fachada de perfeição em sua ilha particular, ocultando segredos sombrios, após um acidente misterioso, a herdeira Cadence tenta recuperar memórias perdidas sobre seu passado, a busca pela verdade revela uma tragédia familiar devastadora que mudou o destino de todos.</p>
+            </div>
+        </div>
+    </section>
+
+      <!-- ================== OUTRAS CATEGORIAS ================== -->
+    <!-- Você pode copiar o bloco acima e mudar o ID e livros para cada categoria: Ficção Científica, Terror, etc. -->
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Déjà Vu Literário. Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>

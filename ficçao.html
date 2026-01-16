@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categorias | Déjà Vu Literário</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="romance.css">
+    <script src="index.js"></script>
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">DEJÁ VU LITERÁRIO</div>
+    <ul class="nav-links">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="categoria.html" class="ativo">Categorias</a></li>
+        <li><a href="perfil.html">Meu perfil</a></li>
+        <li><a href="quemsomos.html">Quem somos</a></li>
+    </ul>
+    <a href="categoria.html" class="nav-btn">Sair</a>
+</nav>
+
+<main class="categoria-main">
+
+    <!-- ================== FILTROS ================== -->
+    <div class="filtros">
+        <a href="romance.html" class="filtro">Romance</a>
+        <a href="ficçao.html" class="filtro">Ficção</a>
+        <a href="suspense.html" class="filtro">Suspense</a>
+        <a href="aventura.html" class="filtro">Aventura</a>
+        
+    </div>
+
+    <!-- ================== FICCAO ================== -->
+    <section id="ficcao">
+        <h2>Ficção</h2>
+        <div class="grid-series">
+            <!-- 10 livros simulados -->
+
+            <div class="card-serie"> <!--livro1-->
+                <img src="https://th.bing.com/th/id/R.f1b4e91832c4615a43955f2d0f5d1795?rik=MW2%2bzNXYZBR9hw&riu=http%3a%2f%2fwww.bookerworm.com%2fimages%2f1984.jpg&ehk=l8MIFhiWt69hsoMix5qeAYOzlObLECDEUWhhsiywKk4%3d&risl=&pid=ImgRaw&r=0" alt="1984">
+                <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    '1984',
+                    '$55,00',
+                    'https://th.bing.com/th/id/R.f1b4e91832c4615a43955f2d0f5d1795?rik=MW2%2bzNXYZBR9hw&riu=http%3a%2f%2fwww.bookerworm.com%2fimages%2f1984.jpg&ehk=l8MIFhiWt69hsoMix5qeAYOzlObLECDEUWhhsiywKk4%3d&risl=&pid=ImgRaw&r=0',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    '1984',
+                    '$55,00',
+                    'https://th.bing.com/th/id/R.f1b4e91832c4615a43955f2d0f5d1795?rik=MW2%2bzNXYZBR9hw&riu=http%3a%2f%2fwww.bookerworm.com%2fimages%2f1984.jpg&ehk=l8MIFhiWt69hsoMix5qeAYOzlObLECDEUWhhsiywKk4%3d&risl=&pid=ImgRaw&r=0',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                <h3>1984</h3>
+                <span class="genero">Ficção</span>
+                <p class="descricao">Winston Smith vive sob o controle total do Grande Irmão e manipula a verdade para o regime, ele inicia um romance proibido com Julia e tenta se rebelar contra a vigilância do Partido, sua tentativa de liberdade termina em tortura, traição e submissão absoluta ao sistema.</p>
+            </div>
+
+            <div class="card-serie"> <!--LIVRO 2-->
+                <img src="https://www.estantediagonal.com.br/wp-content/uploads/2022/06/IMG_1177.jpg" alt="A Biblioteca da Meia-Noite">
+                <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'A Biblioteca da Meia-Noite',
+                    '$45,00',
+                    'https://www.estantediagonal.com.br/wp-content/uploads/2022/06/IMG_1177.jpg',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'A Biblioteca da Meia-Noite',
+                    '$45,00',
+                    'https://www.estantediagonal.com.br/wp-content/uploads/2022/06/IMG_1177.jpg',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                <h3>A Biblioteca da Meia-Noite</h3>
+                <span class="genero">Ficção</span>
+                <p class="descricao">Após uma tentativa de suicídio, Nora vai para uma biblioteca mágica entre a vida e a morte, cada livro permite que ela experimente versões de sua vida baseadas em escolhas passadas, nora explora diversas realidades para descobrir o que realmente faz a vida valer a pena.</p>
+            </div>
+
+            <div class="card-serie"><!--LIVRO 3-->
+                <img src="https://tse3.mm.bing.net/th/id/OIP.ua5QSTrio6fddsfo6yHWFAHaHa?cb=defcache2defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="A Paciente Silenciosa">
+                 <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'A Paciente Silenciosa',
+                    '$69,90',
+                    'https://tse3.mm.bing.net/th/id/OIP.ua5QSTrio6fddsfo6yHWFAHaHa?cb=defcache2defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'A Paciente Silenciosa',
+                    '$69,90' ,
+                    'https://tse3.mm.bing.net/th/id/OIP.ua5QSTrio6fddsfo6yHWFAHaHa?cb=defcache2defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                <h3>A Paciente Silenciosa</h3>
+                <span class="genero">Ficção</span>
+                <p class="descricao">A pintora Alicia Berenson mata o marido e entra em um silêncio absoluto e misterioso, o terapeuta Theo Faber fica obcecado pelo caso e tenta fazê-la falar no hospital psiquiátrico, através de um diário secreto, a investigação revela uma verdade sombria com um final chocante.</p>
+            </div>
+
+            <div class="card-serie"><!--LIVRO 4-->
+                <img src="https://images-na.ssl-images-amazon.com/images/I/71mFnG3Bn3L.jpg" alt="A Metamorfose">
+                 <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'A Metamorfose',
+                    '52,00',
+                    'https://images-na.ssl-images-amazon.com/images/I/71mFnG3Bn3L.jpg',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'A Metamorfose',
+                    '52,00',
+                    'https://images-na.ssl-images-amazon.com/images/I/71mFnG3Bn3L.jpg',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                <h3>A Metamorfose</h3>
+                <span class="genero">Ficção</span>
+                <p class="descricao">Gregor Samsa acorda transformado em um inseto e é isolado por sua família, antes o provedor da casa, ele passa a ser tratado com repulsa e crueldade, a história retrata sua desumanização e o abandono trágico por não ser mais "útil".</p>
+            </div>
+
+            <div class="card-serie"><!--LIVRO 5-->
+                <img src="https://cdn.dooca.store/81243/products/haybdgolpzconyzjxebluvkms4i7ijadeztv_640x640+fill_ffffff.jpg?v=1671033174&webp=0" alt="Duna">
+                <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'A Vida Invisível de Addie Larue',
+                    '89,90',
+                    'https://cdn.dooca.store/81243/products/haybdgolpzconyzjxebluvkms4i7ijadeztv_640x640+fill_ffffff.jpg?v=1671033174&webp=0',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'A Vida Invisível de Addie Larue',
+                    '89,90',
+                    'https://cdn.dooca.store/81243/products/haybdgolpzconyzjxebluvkms4i7ijadeztv_640x640+fill_ffffff.jpg?v=1671033174&webp=0',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                <h3>A Vida Invisível de Addie Larue</h3>
+                <span class="genero">Ficção</span>
+                <p class="descricao">Adeline faz um pacto para ser imortal, mas é amaldiçoada a ser esquecida por todos, ela vive séculos influenciando a arte e a história sem nunca criar laços duradouros, após 300 anos de solidão, ela encontra em uma livraria um jovem que finalmente se lembra dela.</p>
+            </div>
+
+            <div class="card-serie"><!--LIVRO 6-->
+                <img src="https://th.bing.com/th/id/R.b6b043b7ecad40b476026b8712538999?rik=C5BUz2tXhqU0Xg&riu=http%3a%2f%2f3.bp.blogspot.com%2f-NF3YtnpYhqI%2fUVsb09HJs2I%2fAAAAAAAABJ8%2fhXYFC4qDkew%2fs1600%2fRevoluc_a_o%2bdos%2bbichos(2).jpg&ehk=6k0bYhIT0ww0lVg5brsq0PiXT8kHiG03X4dCnFCQ8HY%3d&risl=&pid=ImgRaw&r=0" alt="A Revolução dos Bichos">
+                 <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'A Revolução dos Bichos',
+                    '64,90',
+                    'https://th.bing.com/th/id/R.b6b043b7ecad40b476026b8712538999?rik=C5BUz2tXhqU0Xg&riu=http%3a%2f%2f3.bp.blogspot.com%2f-NF3YtnpYhqI%2fUVsb09HJs2I%2fAAAAAAAABJ8%2fhXYFC4qDkew%2fs1600%2fRevoluc_a_o%2bdos%2bbichos(2).jpg&ehk=6k0bYhIT0ww0lVg5brsq0PiXT8kHiG03X4dCnFCQ8HY%3d&risl=&pid=ImgRaw&r=0',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'A Revolução dos Bichos',
+                    '64,90',
+                    'https://th.bing.com/th/id/R.b6b043b7ecad40b476026b8712538999?rik=C5BUz2tXhqU0Xg&riu=http%3a%2f%2f3.bp.blogspot.com%2f-NF3YtnpYhqI%2fUVsb09HJs2I%2fAAAAAAAABJ8%2fhXYFC4qDkew%2fs1600%2fRevoluc_a_o%2bdos%2bbichos(2).jpg&ehk=6k0bYhIT0ww0lVg5brsq0PiXT8kHiG03X4dCnFCQ8HY%3d&risl=&pid=ImgRaw&r=0',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                <h3>A Revolução dos Bichos</h3>
+                <span class="genero">Ficção</span>
+                <p class="descricao">Animais se rebelam contra os humanos para criar uma sociedade livre e igualitária, liderados pelos porcos, os ideais de liberdade são corrompidos por um novo regime autoritário, a trama mostra como o poder transforma os novos líderes nos mesmos tiranos de antes.</p>
+            </div>
+
+            <div class="card-serie"><!--LIVRO 7-->
+                <img src="https://tse1.mm.bing.net/th/id/OIP.pJQfG29ONfrw3xhMh2QzowHaHa?cb=defcache2defcache=1&w=800&h=800&rs=1&pid=ImgDetMain&o=7&rm=3" alt="O Conto da Aia">
+                 <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'O Conto da Aia',
+                    '52,00',
+                    'https://tse1.mm.bing.net/th/id/OIP.pJQfG29ONfrw3xhMh2QzowHaHa?cb=defcache2defcache=1&w=800&h=800&rs=1&pid=ImgDetMain&o=7&rm=3',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'O Conto da Aia',
+                    '52,00',
+                    'https://tse1.mm.bing.net/th/id/OIP.pJQfG29ONfrw3xhMh2QzowHaHa?cb=defcache2defcache=1&w=800&h=800&rs=1&pid=ImgDetMain&o=7&rm=3',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                <h3>O Conto da Aia</h3>
+                <span class="genero">Ficção</span>
+                <p class="descricao">Numa teocracia totalitária, mulheres férteis são escravizadas apenas para fins reprodutivos, a aia Offred narra sua luta pela sobrevivência em um mundo sem direitos ou liberdade, a trama foca na resistência psicológica e na tentativa de manter a identidade sob opressão.</p>
+            </div>
+
+            <div class="card-serie"><!--LIVRO 8-->
+                <img src="https://i.pinimg.com/originals/ba/15/f7/ba15f73973a86cee6fc31a295d995a78.jpg" alt="Frankenstein">
+                 <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'Frankenstein',
+                    '52,00',
+                    'https://i.pinimg.com/originals/ba/15/f7/ba15f73973a86cee6fc31a295d995a78.jpg',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'Frankenstein',
+                    '52,00',
+                    'https://i.pinimg.com/originals/ba/15/f7/ba15f73973a86cee6fc31a295d995a78.jpg',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                <h3>Frankenstein</h3>
+                <span class="genero">Ficção</span>
+                <p class="descricao">O cientista Victor Frankenstein cria vida a partir de cadáveres, mas rejeita sua criação, abandonada e solitária, a criatura inicia uma perseguição vingativa contra seu criador, o trama explora as trágicas consequências da ambição científica e a busca por humanidade.</p>
+            </div>
+
+            <div class="card-serie"><!--LIVRO 9-->
+                <img src="https://tse2.mm.bing.net/th/id/OIP.yHrLtY20MnPCQofR3cfGuQHaE8?cb=defcache2defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="A Longa Viagem a um Pequeno Planeta Hostil">
+                  <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'A Longa Viagem a um Pequeno Planeta Hostil',
+                    '79,90',
+                    'https://tse2.mm.bing.net/th/id/OIP.yHrLtY20MnPCQofR3cfGuQHaE8?cb=defcache2defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'A Longa Viagem a um Pequeno Planeta Hostil',
+                    '79,90',
+                    'https://tse2.mm.bing.net/th/id/OIP.yHrLtY20MnPCQofR3cfGuQHaE8?cb=defcache2defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                <h3>A longa viagem a um pequeno planeta hostil</h3>
+                <span class="genero">Ficção</span>
+                <p class="descricao">A tripulação da nave Andarilha aceita uma missão perigosa de construir um túnel espacial, o trama foca na convivência e nas relações entre diferentes espécies de alienígenas e humanos, o foco é o desenvolvimento dos personagens e temas como identidade, amor e aceitação.</p>
+            </div>
+
+            <div class="card-serie"><!--LIVRO 10-->
+                <img src="https://m.media-amazon.com/images/I/61hOp6UFvCL.jpg" alt="Admirável Mundo Novo">
+                 <div class="card-overlay">
+                    <a href="#" class="overlay-btn btn-buy" onclick="adicionarAoPerfil(
+                    'Admirável Mundo Novo',
+                    '65,00',
+                    'https://m.media-amazon.com/images/I/61hOp6UFvCL.jpg',
+                    'comprados')">
+                        Comprar
+                    </a>
+
+                    <a href="#" class="overlay-btn btn-save" onclick="adicionarAoPerfil(
+                    'Admirável Mundo Novo',
+                    '65,00',
+                    'https://m.media-amazon.com/images/I/61hOp6UFvCL.jpg',
+                    'salvos')">
+                        Salvar
+                    </a>
+
+                    <a href="leitor.html" class="overlay-btn btn-read">Ler Agora</a>
+                </div>
+                <h3>Admirável Mundo Novo</h3>
+                <span class="genero">Ficção</span>
+                <p class="descricao">Uma sociedade futura é dividida em castas e controlada por genética e drogas de prazer, Bernard Marx se sente inadequado nesse mundo sem emoções reais ou liberdade individual, o encontro com um "selvagem" gera um choque entre a natureza humana e a estabilidade forçada.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================== OUTRAS CATEGORIAS ================== -->
+    <!-- Você pode copiar o bloco acima e mudar o ID e livros para cada categoria: Ficção Científica, Terror, etc. -->
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Déjà Vu Literário. Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>
